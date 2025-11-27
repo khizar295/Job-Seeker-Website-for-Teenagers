@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pasiune & Profesie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="eu-logo">
+          <img
+            src="assets/logo-eu.jpg"
+            alt="Cofinanțat de Uniunea Europeană"
+            height="40"
+          />
+        </div>
+        <div class="gov-logo">
+          <img src="assets/logo-gov.jpg" alt="Guvernul României" height="40" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+    <img src="./assets/Logo-white.svg" alt="">
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Toggle menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <!-- Mobile Menu Overlay -->
+
+        <!-- Navigation Menu -->
+        <div class="nav-menu" id="navMenu">
+          <ul class="nav-links">
+            <li><a href="#despre" class="active">Despre Proiect</a></li>
+            <li><a href="#beneficii">Beneficii</a></li>
+            <li><a href="#servicii">Servicii</a></li>
+            <li><a href="#aplicanti">Aplicanti</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <a href="#aplica" class="btn btn-primary btn-nav">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            Aplica
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header
+      class="hero"
+      style="background-image: url('assets/group-walking.jpg'); background-size: cover; background-repeat: no-repeat;"
+    >
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>
+            TRANSFORMĂ-ȚI PASIUNEA<br /><span>ÎNTR-O PROFESIE REALĂ.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Pasiune și profesie – Tinerii care schimbă lumea
+          </p>
+          <p class="hero-description">
+            este un proiect dedicat nerilor sub 30 de ani, a!at în derulare în
+            Regiunea Nord-Vest, cu scopul de a facilita accesul acestora la
+            piața muncii și de a-i sprijini să își construiască un parcurs
+            profesional solid și adaptat realităților economice actuale.
+          </p>
+          <a href="#aplica" class="btn btn-primary btn-lg">
+            Aplica
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="arrow-icon"
+            >
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+
+          <p style="margin-top: 20px">
+            Proiectul este implementat de Vernill Design Now SRL, este
+            co--nanțat din Fondul Social European+, prin Programul Educație și
+            Ocupare 2021–2027, și are o durată de 36 de luni: august 2025 –
+            iulie 2028. <br />Buget total: 4.975.366,37 lei, din care -nanțare
+            UE + buget de stat: 4.726.598,05 lei.
+          </p>
+        </div>
+      </div>
+
+      <!-- Decorative Elements -->
+      <img
+        class="decoration cross-white"
+        src="assets/decoration-cross.png"
+        style="
+          top: 20%;
+          left: 55%;
+          width: 60px;
+          filter: brightness(0) invert(1);
+        "
+      />
+      <img
+        class="decoration cross-red"
+        src="assets/decoration-cross.png"
+        style="top: 20%; left: 60%; width: 60px"
+      />
+      <img
+        class="decoration dots"
+        src="assets/decoration-dots.png"
+        style="
+          bottom: 20%;
+          left: 50%;
+          width: 100px;
+          opacity: 0.6;
+          filter: brightness(0) invert(1);
+        "
+      />
+      <img
+        class="decoration dots"
+        src="assets/decoration-dots.png"
+        style="
+          top: 40%;
+          right: 10%;
+          width: 100px;
+          opacity: 0.6;
+          filter: brightness(0) invert(1);
+        "
+      />
+      <img
+        class="decoration cross-white"
+        src="assets/decoration-cross.png"
+        style="
+          bottom: 10%;
+          right: 18%;
+          width: 60px;
+          filter: brightness(0) invert(1);
+        "
+      />
+      <img
+        class="decoration cross-red"
+        src="assets/decoration-cross.png"
+        style="bottom: 10%; right: 12%; width: 60px"
+      />
+    </header>
+
+    <!-- Objectives Section -->
+    <section id="despre" class="section objectives-section">
+      <div class="container">
+        <div class="objectives-content">
+          <div class="objectives-text">
+            <div class="section-header">
+              <div class="square-icon"></div>
+              <h2>Obiectivele proiectului:</h2>
+            </div>
+
+            <ul class="objectives-list">
+              <li>
+                <div class="check-icon">✓</div>
+                <p>
+                  Sprijinirea a 280 de neri cu domiciliul in judetele Cluj,
+                  Bistrița Năsăud, Maramureș, Satu Mare, Sălaj și Bihor
+                  (inclusiv neri NEETs și neri de etnie romă) în procesul de
+                  orientare profesională și integrare pe piața muncii.
+                </p>
+              </li>
+              <li>
+                <div class="check-icon">✓</div>
+                <p>
+                  Furnizarea de
+                  <strong
+                    >servicii gratuite de informare, consiliere profesională și
+                    mediere.</strong
+                  >
+                </p>
+              </li>
+              <li>
+                <div class="check-icon">✓</div>
+                <div class="text-block">
+                  <p>
+                    Derularea de
+                    <strong>programe de formare profesională</strong> în trei
+                    domenii actuale și cerute pe piața muncii:
+                  </p>
+                  <ul class="sub-list">
+                    <li>
+                      Vânzări și negociere – Agent de vânzări (acreditat- 200
+                      locuri)
+                    </li>
+                    <li>
+                      Instalator panouri fotovoltaice (acreditat- 80 locuri)
+                    </li>
+                    <li>Design interior (pracce, neacreditat- 28 locuri)</li>
+                  </ul>
+                </div>
+              </li>
+              <!-- <li>
+                            <div class="check-icon">✓</div>
+                            <p>Furnizare de <strong>servicii gratuite de mediere</strong> între candidați și
+                                angajatori.(asistență pentru angajare)</p>
+                        </li> -->
+            </ul>
+
+            <div class="section-header mt-50">
+              <div class="square-icon"></div>
+              <h2>Impact pe termen lung</h2>
+            </div>
+            <p class="impact-text">
+              • Proiectul urmărește <strong>reducerea șomajului</strong>,
+              creșterea
+              <strong>autonomiei profesionale, integrarea tinerilor</strong> în
+              domenii actuale și competitive și
+              <strong>stimularea unei economii locale sustenabile</strong> în
+              regiunea Nord-Vest.
+            </p>
+          </div>
+          <div class="objectives-image">
+            <div class="image-wrapper">
+                            <div
+              style="
+                background-color: #0000ff42;
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: 1;
+              "
+            ></div>
+              <img
+                src="assets/group-laptop.jpg"
+                alt="Tineri lucrand impreuna"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative dots top center -->
+      <img
+        class="decoration"
+        src="assets/decoration-dots.png"
+        style="
+          position: absolute;
+          top: 20px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 60px;
+          opacity: 0.6;
+        "
+      />
+    </section>
+
+    <!-- Applicants Section -->
+    <section id="aplicanti" class="section applicants-section">
+      <div class="container">
+        <div class="applicants-content">
+          <div class="applicants-text">
+            <div class="section-title-large">
+              <h2>Aplicanți</h2>
+              <p class="subtitle">Cine se poate înscrie?</p>
+            </div>
+
+            <p class="intro-text">
+              Tineri cu vârsta între 16 și 30 de ani din Regiunea Nord-Vest
+              care:
+            </p>
+
+            <div class="requirements-grid">
+              <div class="req-column">
+                <ul class="req-list">
+                  <li>
+                    sunt în căutarea unui loc de muncă;<br />
+                    sunt șomeri sau inactivi;<br />
+                    vor să se recalifice sau să își dezvolte competențele.
+                  </li>
+                </ul>
+              </div>
+              <div class="req-column">
+                <ul class="req-list">
+                  <li>
+                    Carte de identate<br />
+                    Dovadă de domiciliu sau reședință în Regiunea Nord-Vest<br />
+                   Documente simple care se solicită la înscriere (le explicăm pe loc)
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="steps-grid">
+              <div class="step-column">
+                <ol class="steps-list">
+                  <li>
+                    Completezi formularul de înscriere online (butonul
+                    „Înscrie-te").
+                  </li>
+                  <li>
+                    Te contactăm pentru confirmare și programare la prima
+                    sesiune.
+                  </li>
+                  <li>
+                    Alegi serviciile și cursurile la care vrei să participi.
+                  </li>
+                  <li>Începi programul - totul gratuit.</li>
+                </ol>
+              </div>
+              <div class="step-column">
+                <ul class="req-list">
+                  <li>
+                    Proces simplu, rapid și prietenos.<br />
+                    Ești mereu ghidat de echipa proiectului.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <a href="#aplica" class="btn btn-primary btn-lg mt-40">
+              Aplica
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="arrow-icon"
+              >
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <!-- Decorative elements for this section -->
+            <img
+              class="decoration"
+              src="assets/decoration-dots.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                left: 120px;
+                width: 60px;
+                opacity: 0.6;
+              "
+            />
+            <img
+              class="decoration"
+              src="assets/decoration-cross.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                right: 600px;
+                transform: scale(1.5);
+                width: 30px;
+              "
+            />
+            <img
+              class="decoration"
+              src="assets/decoration-cross.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                right: 650px;
+                transform: scale(1.5);
+                width: 30px;
+              "
+            />
+          </div>
+          <div class="applicants-image-container">
+            <div
+              style="
+                background-color: #0000ff42;
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: 1;
+              "
+            ></div>
+            <!-- The image takes up the full right side -->
+            <img src="assets/student-girl.jpg" alt="Studenta zambind" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- benifits -->
+     
+    <div class="last-section">
+      <div class="left">
+        <h1>Beneficii:</h1>
+        <p>
+          Participarea în proiect este
+          <span class="highlight">100% gratuită</span>, iar fiecare tânăr
+          primește acces la un pachet complet de sprijin în carieră.
+        </p>
+
+        <div class="benefits-title">Beneficiile colaborarii cu noi:</div>
+
+        <div class="benefits-grid">
+          <div class="benefit">
+            <div class="benefit-number">1.</div>
+            <div class="benefit-text">
+              Mai aproape de job-ul ideal pentru tine
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-number">2.</div>
+            <div class="benefit-text"> Program 100% gratuit</div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-number">3.</div>
+            <div class="benefit-text">
+             Cer-cări recunoscute național și european
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-number">4.</div>
+            <div class="benefit-text">
+              Bonus de succes, aproximativ 1000 lei
+            </div>
+          </div>
+        </div>
+
+        <div class="qr-main">
+          <div class="qr"><img src="./assets/adobe-express-qr-code.svg" alt="" /></div>
+
+          <div>
+            <div class="contact icons">
+              <i class="fa-solid fa-phone"></i> 0729 400 117
+            </div>
+            <div class="contact icons">
+              <i class="fa-solid fa-envelope"></i> psp.proiect@vernill.ro
+            </div>
+            <div class="contact icons">
+              <i class="fa-solid fa-location-dot"></i> str. Oasului nr 207
+            </div>
+          </div>
+        </div>
+
+        <button class="button">Aplică</button>
+      </div>
+
+      <div class="right">
+        <img src="./assets/student-boy.jpg" alt="" />
+        <div class="overlay"></div>
+      </div>
+    </div>
+
+    <section class="services-wrapper" style="position: relative; margin-top: 40px; margin-bottom: 40px;">
+    <h2 class="services-title">Servicii:</h2>
+
+    <div class="service-box">
+
+        <!-- 1st Item -->
+        <div class="service-item">
+            <div class="service-icon">
+                <img src="./assets/Asset 4.svg" alt="">
+            </div>
+
+            <div class="service-content">
+                <h3 class="service-heading">Consiliere profesională personalizată (ședințe 1 la 1)</h3>
+
+                <ul class="service-list">
+                    <li>Testarea personalității (interese, valori, determinare)</li>
+                    <li>Testarea inteligenței (abilități emotive și cognitive)</li>
+                    <li>Testarea comportamentului</li>
+                    <li>Testarea aptitudinilor înnăscute</li>
+                    <li>Intervenție psihologică și pregătirea unui CV profesional</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 2nd Item -->
+        <div class="service-item">
+            <div class="service-icon">
+               <img src="./assets/Asset 3.svg" alt="">
+            </div>
+
+            <div class="service-content">
+                <h3 class="service-heading">Cursuri acreditate, cerute pe piața muncii</h3>
+
+                <p class="service-text">
+                    La fel ca și consilierea, cursurile acreditate sunt 100% gratuite. La absolvirea cursurilor,
+                    fiecare absolvent va primi un bonus de succes de aproximativ 1000 lei.
+                </p>
+
+                <button class="service-btn">Vezi cursuri</button>
+            </div>
+        </div>
+
+        <!-- 3rd Item -->
+        <div class="service-item">
+            <div class="service-icon">
+              <img src="./assets/Asset 2.svg" alt="">
+            </div>
+
+            <div class="service-content">
+                <h3 class="service-heading">Mediere pe piața muncii (ședințe 1 la 1)</h3>
+
+                <ul class="service-list">
+                    <li>Afli rapid ce joburi ți se potrivesc</li>
+                    <li>Primești acces la locuri de muncă reale</li>
+                    <li>Ghidare completă de la A la Z</li>
+                    <li>Scapi de stresul interviurilor</li>
+                    <li>Îți crești șansele de angajare rapid</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <div class="service-image-bg" style="position: absolute; right: 0; top: 0; height: 100%; width: 35%; z-index: -1; overflow: hidden;">
+        <img src="./assets/student-boy.jpg" alt="">
+        <div class="overlay"></div>
+      </div>
+</section>
+
+    <!-- services -->
+
+    <section id="servicii" class="section courses-section">
+      <div class="container" style="position: relative;">
+               <img
+              class="decoration"
+              src="assets/decoration-cross.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                left: 60px;
+                transform: scale(1.5);
+                width: 30px;
+              "
+            />
+            <img
+              class="decoration"
+              src="assets/decoration-cross.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                left: 0px;
+                transform: scale(1.5);
+                width: 30px;
+              "
+            />
+        <div class="courses-intro">
+          <div class="intro-left">
+            <div class="section-label">Cursuri acreditate, cerute pe piața muncii</div>
+            <h2>Dezvoltă-ți<br />abilitățile</h2>
+            <p class="sub-h2">în domenii de viitor</p>
+            <p class="bonus-text">
+              La fel ca și consilierea, cursurile acreditate, recunoscute internațional sunt 100% gratuite. În
+plus, la absolvirea cursurilor, -ecare absolvent va primi un bonus de succes de aproximav 1000
+lei.
+
+            </p>
+          </div>
+          
+        </div>
+        <div class="courses-grid">
+          <!-- Card 1 -->
+          <div class="course-card">
+            <div class="card-top-accent"></div>
+            <h3>Vânzări și<br />Negociere</h3>
+            <p class="accreditation">Curs Acreditat</p>
+            <div class="card-content">
+              <p>
+                Vei învăța, pas cu pas, cum să comunici convingător, să înțelegi
+                ce își dorește un client, să prezinți produsele într-un mod
+                profesionist și să negociezi asIel încât să câșgi încrederea
+                oamenilor și să obții rezultate reale. La -nal, vei ș cum să
+                închizi vânzări, cum să gesonezi obiecții și cum să transformi
+                discuțiile di-cile în oportunități. Cu alte cuvinte, vei pleca
+                din curs cu abilități pracce pe care le poți folosi imediat
+                într-un job sau în propriul tău proiect.
+              </p>
+            </div>
+            <a href="#" class="card-link"
+              >Cere detalii <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <!-- Card 2 -->
+          <div class="course-card">
+            <div class="card-top-accent"></div>
+            <h3>Instalator Panouri<br />Fotovoltaice</h3>
+            <p class="accreditation">Curs Acreditat</p>
+            <div class="card-content">
+              <p>
+                Vei - pregăt pentru unul dintre cele mai căutate și bine plăte
+                domenii din energie: instalarea sistemelor fotovoltaice. În
+                cadrul cursului vei învăța exact ceea ce ai nevoie în teren – de
+                la cum funcționează un sistem solar, la montaj, conectare,
+                veri-cări, siguranță și punerea în funcțiune. Scopul este ca, la
+                -nal, să poți instala un sistem fotovoltaic cap-coadă, în mod
+                profesionist și în siguranță, asIel încât să poți lucra rapid
+                într-o -rmă de energie verde sau să îți deschizi propria
+                companie de montaj sisteme fotovoltaice. <br />
+                Pracc, cursul te ajută să transformi meseria ta într-o carieră
+                modernă, stabilă și orientată spre viitor.
+              </p>
+            </div>
+            <a href="#" class="card-link"
+              >Cere detalii <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+          <!-- Card 3 -->
+          <div class="course-card">
+            <div class="card-top-accent"></div>
+            <h3>Design<br />Interior</h3>
+            <p class="accreditation">Curs Practic</p>
+            <div class="card-content">
+              <p>
+                Te vom ajuta să intri în lumea designului interior cu abilități
+                concrete, pe care le poți folosi imediat în proiecte reale. La
+                curs vei învăța cum să gândeș un spațiu frumos și funcțional,
+                cum să creezi un concept de amenajare, cum să alegi culori,
+                materiale și mobilier, dar și cum să lucrezi în programe
+                digitale folosite în domeniu. Scopul este ca, la -nal, să poți
+                realiza singur un proiect complet – de la idee și schițe, până
+                la prezentarea -nală către un client. Pracc, cursul îți deschide
+                drumul către o carieră creavă, modernă și !exibilă, în care poți
+                lucra atât în -rme de design, cât și ca freelancer.
+              </p>
+            </div>
+            <a href="#" class="card-link"
+              >Cere detalii <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <!-- Full width background image covering half the section height -->
+      <div class="courses-bg-full">
+        <img src="assets/group-meeting.jpg" alt="Background" />
+        <div class="overlay-gradient"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-header">
+          <h2>CONTACT</h2>
+          <div class="team-header">
+            <img
+              class="decoration"
+              src="assets/decoration-dots.png"
+              style="
+                position: absolute;
+                top: -50px;
+                left: 20%;
+                transform: translateX(-50%);
+                width: 80px;
+                opacity: 0.6;
+              "
+            />
+            <h3>Echipa "Tinerii care schimbă lumea"</h3>
+          </div>
+        </div>
+
+        <div class="contact-content">
+          <!-- Contact Form -->
+          <div class="contact-form-container">
+            <div class="form-box">
+              <h4>COMPLETEZI FORMULARUL</h4>
+              <form action="#" method="POST">
+                <input type="text" placeholder="Numele Prenumele" required />
+                <input type="email" placeholder="Email-ul" required />
+                <input type="tel" placeholder="Telefon" required />
+                <textarea placeholder="Mesajul" rows="4"></textarea>
+                <button type="submit" class="btn btn-primary btn-block">
+                  TRIMITE MESAJUL
+                </button>
+              </form>
+            </div>
+
+            <div class="contact-info">
+              <div class="info-item">
+                <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                <span>0729 400 117</span>
+              </div>
+              <div class="info-item">
+                <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                <span>psp.proiect@vernill.ro</span>
+              </div>
+              <div class="info-item">
+                <div class="icon-circle"><i class="fas fa-globe"></i></div>
+                <span>Str. Oașului nr. 207, Cluj-Napoca</span>
+              </div>
+            </div>
+
+            <!-- Decorative dots bottom left -->
+            <img
+              class="decoration"
+              src="assets/decoration-dots.png"
+              style="
+                position: absolute;
+                bottom: -80px;
+                left: 50px;
+                width: 90px;
+                opacity: 0.6;
+              "
+            />
+          </div>
+
+          <!-- Team Members -->
+          <div class="team-grid">
+            <!-- Member 1 -->
+            <div class="team-member">
+              <div class="member-img">
+                <img
+                  src="./assets/WhatsApp Image 2025-11-25 at 11.54.40 PM.jpeg"
+                  alt="Mihaela Onea"
+                  style="object-position: 0 0"
+                />
+              </div>
+              <div class="member-info">
+                <h4>Mihaela Onea</h4>
+                <p class="role">Manager proiect</p>
+                <p class="desc">
+                  Coordoneaza echipa de proiect si tine legatura cu autoritatea
+                  contractanta
+                </p>
+              </div>
+            </div>
+
+            <!-- Member 2 -->
+            <div class="team-member">
+              <div class="member-img">
+                <img
+                  src="./assets/WhatsApp Image 2025-11-25 at 11.55.08 PM.jpeg"
+                  alt="Dania Savulescu"
+                  style="object-position: 50% 0"
+                />
+              </div>
+              <div class="member-info">
+                <h4>Dania Savulescu</h4>
+                <p class="role">Expert grup tinta</p>
+                <p class="desc">
+                  Stabileste parteneriate cu organizatii de tineri si promoveaza
+                  programul
+                </p>
+              </div>
+            </div>
+
+            <!-- Member 3 -->
+            <div class="team-member">
+              <div class="member-img">
+                <img
+                  src="./assets/WhatsApp Image 2025-11-25 at 11.55.24 PM (1).jpeg"
+                  alt="Claudia Muresan"
+                  style="object-position: 0 50%"
+                />
+              </div>
+              <div class="member-info">
+                <h4>Claudia Muresan</h4>
+                <p class="role">Expert grup tinta si mediator</p>
+                <p class="desc">
+                  Asista tinerii in parcurgerea programului si mediaza relatia
+                  dintre tineri si angajatori
+                </p>
+              </div>
+            </div>
+
+            <!-- Member 4 -->
+            <div class="team-member">
+              <div class="member-img">
+                <img
+                  src="./assets/WhatsApp Image 2025-11-25 at 11.55.38 PM.jpeg"
+                  alt="Denisa Festila"
+                  style="object-position: 50% 50%"
+                />
+              </div>
+              <div class="member-info">
+                <h4>Denisa Festila</h4>
+                <p class="role">Consilier psiholog</p>
+                <p class="desc">
+                  Discuta cu tinerii, ii ajuta sa constientizeze atu-urile lor
+                  personale si sa fie increzatori in sansele lor de reusita
+                  profesionala.
+                </p>
+              </div>
+            </div>
+
+            <!-- Member 5 -->
+            <div class="team-member">
+              <div class="member-img">
+                <img
+                  src="./assets/WhatsApp Image 2025-11-25 at 11.54.40 PM.jpeg"
+                  alt="Sergiu Cobarzan"
+                  style="object-position: 100% 0"
+                />
+              </div>
+              <div class="member-info">
+                <h4>Sergiu Cobarzan</h4>
+                <p class="role">Expert financiar</p>
+                <p class="desc">
+                  Monitorizeaza cheltuielile proiectului, planifica bugetul si
+                  raporteaza datele catre autoritatea contractanta.
+                </p>
+              </div>
+            </div>
+
+            <!-- Decorative crosses bottom right -->
+            <img
+              class="decoration"
+              src="assets/decoration-cross.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                right: 90px;
+                transform: scale(1.5);
+                width: 45px;
+              "
+            />
+            <img
+              class="decoration"
+              src="assets/decoration-cross.png"
+              style="
+                position: absolute;
+                bottom: 40px;
+                right: 150px;
+                transform: scale(1.5);
+                width: 45px;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+        <!-- Social Sidebar -->
+    <div class="social-sidebar">
+        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <footer class="pp-footer">
+
+    <div class="pp-footer-container">
+
+        <!-- Logo -->
+        <div class="pp-footer-col pp-logo-col">
+            <img src="./assets/Logo Pasiune si Profesie.ai (1).svg" alt="logo" class="pp-footer-logo">
+        </div>
+
+        <!-- Links -->
+        <div class="pp-footer-col">
+            <h4 class="pp-footer-title">LINKURI</h4>
+            <ul class="pp-footer-links">
+                <li><a href="#">Acasa</a></li>
+                <li><a href="#">Despre Proiect</a></li>
+                <li><a href="#">Beneficii</a></li>
+                <li><a href="#">Aplicanți</a></li>
+                <li><a href="#">Echipa</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="pp-footer-col">
+            <h4 class="pp-footer-title">INFORMAȚII DE CONTACT</h4>
+
+            <p><strong>Email:</strong> psp.proiect@vernil.ro</p>
+            <p><strong>Telefon:</strong> 0729 400 117</p>
+        </div>
+
+        <!-- Social -->
+        <div class="pp-footer-col">
+            <h4 class="pp-footer-title">URMAȚI-NE</h4>
+            <div class="pp-footer-socials">
+                <a href="#" class="pp-social facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="pp-social insta"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <hr class="pp-footer-line">
+
+    <div class="pp-footer-bottom">
+        <p>© 2025 Pasiune și profesie: Tinerii care schimbă lumea</p>
+        <div class="pp-footer-bottom-links">
+            <a href="#">Politică Cookie</a>
+            <a href="#">Politică de Confidențialitate</a>
+            <a href="#">Termeni și Condiții</a>
+        </div>
+    </div>
+
+</footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
